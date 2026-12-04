@@ -3,12 +3,13 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node index.js",
+    "deploy": "node deploy-commands.js"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": "",
+  "description": "Bot Discord de l'association Rose Griffon : clans et profils de joueurs",
   "dependencies": {
     "discord.js": "^14.18.0",
     "dotenv": "^16.4.7"
